@@ -16,7 +16,7 @@ const navigationLinks = [
         path: '/services'
     },
     {
-        label: 'projects',
+        label: 'Projects',
         path: '/projects'
     }
 ]

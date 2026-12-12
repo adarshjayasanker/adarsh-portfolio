@@ -9,8 +9,8 @@ const Hero = () => {
             <Container className="grid items-center gap-12 py-16 md:grid-cols-2 md:py-24 lg:gap-20">
                 <div>
                     <Badge variant="primary">Full-Stack Developer</Badge>
-                    <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">Building digital solutions for real-world problems.</h1>
-                    <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 md:text-lg">I develop responsive web applications and reliable backend systems using React, Node.js and modern web technologies.</p>
+                    <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">I build web applications that solve real business problems.</h1>
+                    <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 md:text-lg">I develop responsive web applications and reliable backend systems using React, Node.js and modern web technologies, turning practical requirements into functional digital solutions.</p>
                     <div className="mt-8 flex flex-wrap gap-4">
                         <Link to='/projects' className="inline-flex items-center justify-center rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-700">Explore Projects</Link>
                         <Link to='/contact' className="inline-flex items-center justify-center rounded-lg border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50">Get in Touch</Link>
